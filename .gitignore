@@ -1,0 +1,7 @@
+# Derlenmiş dosyalar
+*.o
+*.bin
+*.iso
+
+# QEMU ve log dosyaları
+*.log
